@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Dating Profile Mockups — Andy</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#111;color:#222}
+header{position:sticky;top:0;z-index:9;background:rgba(17,17,17,.92);backdrop-filter:blur(8px);padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+header h1{font-size:15px;margin:0 0 6px;color:#fff}header h1 small{color:#aaa;font-weight:400}
+nav{display:flex;gap:6px}nav button{flex:1;border:0;border-radius:999px;padding:9px 4px;font-weight:700;font-size:13px;background:#2b2b2b;color:#ddd;cursor:pointer}
+nav button.on[data-p=tinder]{background:linear-gradient(45deg,#fd267d,#ff7854);color:#fff}
+nav button.on[data-p=hinge]{background:#fff;color:#000}
+nav button.on[data-p=bumble]{background:#ffc629;color:#000}
+nav button.on[data-p=league]{background:#f3e9d2;color:#111}
+main{max-width:430px;margin:0 auto;padding:10px 10px 40px}
+.page{display:none}.page.on{display:block}
+.mock{font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.65;text-align:center;padding:6px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.45);margin-bottom:14px}
+.photo{aspect-ratio:4/5;display:flex;flex-direction:column;justify-content:flex-end;padding:16px;color:#fff;position:relative}
+.photo b{font-size:20px;text-shadow:0 2px 10px rgba(0,0,0,.5)}.photo span{opacity:.92;text-shadow:0 1px 6px rgba(0,0,0,.6);font-size:13px}
+.num{position:absolute;top:12px;left:12px;background:rgba(0,0,0,.55);padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700}
+.p1{background:linear-gradient(180deg,#355c7d,#f67280 55%,#f8b195)}.p2{background:linear-gradient(180deg,#2d6a4f,#95d5b2)}.p3{background:linear-gradient(180deg,#6c757d,#adb5bd)}.p4{background:linear-gradient(180deg,#7f5539,#ddb892)}.p5{background:linear-gradient(180deg,#0077b6,#90e0ef)}.p6{background:linear-gradient(180deg,#3a2e39,#9d8189)}
+.body{padding:16px}.name{font-size:28px;font-weight:800}.age{font-weight:400;color:#666}
+.meta{color:#555;margin:6px 0;line-height:1.45}.bio{line-height:1.55;white-space:pre-wrap}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.chip{border:1.5px solid #ddd;border-radius:999px;padding:5px 11px;font-size:13px}
+.copy{border:0;border-radius:999px;padding:8px 14px;font-weight:700;cursor:pointer;margin-top:10px;background:#222;color:#fff}
+.copy:active{transform:scale(.97)}
+.actions{display:flex;justify-content:space-around;padding:14px;font-size:26px}
+.actions i{font-style:normal;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;box-shadow:0 3px 12px rgba(0,0,0,.18);background:#fff}
+.note{background:#fff8e1;border:1px solid #ffe082;border-radius:12px;padding:12px;line-height:1.5;font-size:14px;margin-bottom:14px}
+.prompt{padding:18px 16px}.prompt small{color:#777;font-weight:600}.prompt p{font-size:21px;line-height:1.35;margin:8px 0;font-family:Georgia,serif}
+.hinge .card{border-radius:12px}.hinge .name{font-family:Georgia,serif}
+.bumble .card{border-radius:20px}.bumble .copy{background:#ffc629;color:#000}
+.league{font-family:Georgia,serif}.league .card{border-radius:4px;border:1px solid #d8c9a3;background:#fffdf7}.league .copy{background:#111}
+.tinder .copy{background:linear-gradient(45deg,#fd267d,#ff7854)}
+footer{color:#888;text-align:center;font-size:12px;padding:10px}
+</style></head><body>
+<header><h1>Dating Profile Mockups <small>· Mockup only, not a login · tap a platform</small></h1>
+<nav>
+<button data-p="tinder" class="on">Tinder</button><button data-p="hinge">Hinge</button><button data-p="bumble">Bumble</button><button data-p="league">The League</button>
+</nav></header>
+<main id="app"></main>
+<footer>Mockups for Andy to copy into the real apps. Photo placeholders show the chosen order. Delete “I am boring” everywhere.</footer>
+<script>
+const PHOTOS=[
+["1 · Lead photo","Sunset backwards-cap close-up","Eyes visible, smiling, Diamond Head","p1"],
+["2","Grilling / Mauka to Makai","With the bowl, palms and ocean","p2"],
+["3","Mirror selfie, full-body","Shows 6'1\" honestly, good outfit","p3"],
+["4","Dog-kiss photo","Joyful, use everywhere","p4"],
+["5","Waterfall or beach","Hawaii, outdoors","p5"],
+["6 · One hat max","Cowboy hat, leather jacket","Charming, last slot","p6"]];
+const LONG="Guest services manager at a ranch on Oahu — horses, ocean, and tourists by day. Homebody by night: cooking for people I love, too many books, movies I've seen ten times, and a cat who runs the house. Alaska roots, Hawaii heart, speaks Icelandic for some reason. Looking for someone kind who wants a simple, good life — beach mornings, home-cooked dinners, and laughing a lot.";
+const SHORT="Ranch guy on Oahu. I cook, I read too much, my cat is in charge. Alaska → Hawaii. Looking for kind and real.";
+const LOC="Kāneʻohe / Kaaawa, Hawaii · 39 · 6'1\" · Verified";
+const JOB="Guest Services Manager @ Kualoa Ranch · Dinosaur Supervisor";
+const INTENT="Looking for: Long-term relationship";
+const photos=()=>PHOTOS.map(p=>`<section class="card"><div class="photo ${p[3]}"><span class="num">Photo ${p[0]}</span><b>${p[1]}</b><span>${p[2]}</span></div></section>`).join("");
+const head=(extra="")=>`<section class="card"><div class="photo p1"><span class="num">Photo 1 · Lead</span><b>Sunset backwards-cap close-up</b><span>Eyes visible, smiling, Diamond Head</span></div><div class="body"><div class="name">Andy <span class="age">39</span></div><div class="meta">${LOC}<br>${JOB}<br>${INTENT}${extra}</div></div></section>`;
+const restPhotos=()=>PHOTOS.slice(1).map(p=>`<section class="card"><div class="photo ${p[3]}"><span class="num">Photo ${p[0]}</span><b>${p[1]}</b><span>${p[2]}</span></div></section>`).join("");
+const bioCard=(t,label)=>`<section class="card"><div class="body"><div class="bio">${t}</div><button class="copy" data-copy="${encodeURIComponent(t)}">Copy ${label}</button></div></section>`;
+const prompt=(q,a)=>`<section class="card prompt"><small>${q}</small><p>${a}</p><button class="copy" data-copy="${encodeURIComponent(a)}">Copy answer</button></section>`;
+const pages={
+tinder:`<div class="page on tinder"><div class="mock">Tinder Mockup</div>${head()}
+<section class="card"><div class="actions"><i style="color:#fd267d">✕</i><i style="color:#00c2ff">★</i><i style="color:#00e0a4">♥</i></div><div class="body"><div class="bio">${SHORT}</div><button class="copy" data-copy="${encodeURIComponent(SHORT)}">Copy Tinder bio</button>
+<div class="chips">${["Cooking","Reading","Film","Swimming","Surfing","Travel"].map(c=>`<span class="chip">${c}</span>`).join("")}</div>
+<div class="meta">Anthem / top artists: Queen · Elton John · David Bowie (keep)<br>Fix location: delete “Lives in Anchorage.”</div></div></section>
+${restPhotos()}<div class="note"><b>Full bio if space allows:</b><br>${LONG}<br><button class="copy" data-copy="${encodeURIComponent(LONG)}">Copy long bio</button></div></div>`,
+hinge:`<div class="page hinge"><div class="mock">Hinge Mockup</div>${head("<br>Open to kids · Cat · Show job, kids, pets")}
+${prompt("The way to win me over is","Feed me something you made, or let me feed you. Bonus points if you have a favorite beach and strong opinions about poke.")}
+${restPhotos()}
+${prompt("My simple pleasures","Sunrise at the beach before work, a book I can't put down, my cat asleep on my feet, and cooking a big dinner for people I love.")}
+${prompt("We'll get along if","You're kind, you laugh easily, and your idea of a perfect day is ocean in the morning and home-cooked food at night.")}
+${bioCard(LONG,"bio")}
+<div class="note">Date ideas keep: picnic, mini golf, museum. Add voice prompt: 20 seconds on a perfect Sunday. Intentions: Long-term relationship.</div></div>`,
+bumble:`<div class="page bumble"><div class="mock">Bumble Mockup</div>${head()}
+${bioCard(LONG,"bio")}
+<div class="note"><b>Keep your existing Bumble prompts</b> — they were your strongest: “Leftover pizza?”, sunrise, and “best meal you've ever had prepared with love.” Keep interests and languages. Fix only bio, photo order, and location. Check the 7 waiting likes; reply only to people you want to talk to.</div>
+${restPhotos()}
+<div class="note">Consistency: pick one true religion answer and use it on every app. Bumble said Apolitical / Agnostic, Hinge said Atheist.</div></div>`,
+league:`<div class="page league"><div class="mock">The League Mockup</div>${head()}
+<section class="card"><div class="body"><div class="meta"><b>Work</b><br>Guest Services Manager @ The Alaska Railroad • OnBoard Superhero @ The Alaska Railroad • Dinosaur Supervisor @ Kualoa Ranch Hawaii, Inc.<br><br><b>Dream job</b> Children's book illustration<br><b>Languages</b> Icelandic<br><b>Interests</b> Guitar · Human Dignity · Compassion</div></div></section>
+${bioCard(LONG,"bio")}${restPhotos()}
+<div class="note">Fill empty photo slots with cat, horse-at-work, and cooking photos when taken. Hawaii pool is tiny; pay nothing.</div></div>`};
+document.getElementById("app").innerHTML=Object.values(pages).join("");
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
+ document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("on",x===b));
+ document.querySelectorAll(".page").forEach(p=>p.classList.toggle("on",p.classList.contains(b.dataset.p)));
+ location.hash=b.dataset.p;scrollTo(0,0);});
+if(location.hash){const b=document.querySelector(`[data-p="${location.hash.slice(1)}"]`);if(b)b.click();}
+document.addEventListener("click",async e=>{const b=e.target.closest("[data-copy]");if(!b)return;
+ try{await navigator.clipboard.writeText(decodeURIComponent(b.dataset.copy));b.textContent="Copied ✓";setTimeout(()=>b.textContent=b.textContent.replace("Copied ✓","Copy"),1600);}catch(_){b.textContent="Select text to copy";}});
+</script></body></html>
